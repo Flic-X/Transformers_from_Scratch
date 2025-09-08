@@ -205,7 +205,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 If you have questions about this implementation or suggestions for improvement, feel free to open an issue or reach out directly.
-
+shrirangvaidya88.80@gmail.com
+https://www.linkedin.com/in/shrirangvaidya/
 ---
 
 *This implementation is designed for educational purposes. For production use cases, consider using optimized libraries like Hugging Face Transformers.*
